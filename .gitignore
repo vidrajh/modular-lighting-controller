@@ -1,0 +1,17 @@
+# Local network settings
+firmware/include/config.h
+web/config.js
+.env*
+*.pem
+*.key
+
+# PlatformIO and editor output
+.pio/
+.vscode/
+.idea/
+*.bin
+*.elf
+*.map
+.DS_Store
+Thumbs.db
+node_modules/
